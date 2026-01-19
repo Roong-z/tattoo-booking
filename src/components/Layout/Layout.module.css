@@ -1,0 +1,21 @@
+.shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  width: min(980px, 92vw);
+  margin: 0 auto;
+  padding: 56px 0 80px;
+  flex: 1;
+}
+
+.footer {
+  width: min(980px, 92vw);
+  margin: 0 auto;
+  padding: 22px 0;
+  opacity: 0.6;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+}
