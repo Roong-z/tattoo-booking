@@ -2,7 +2,6 @@ import { NavLink } from 'react-router-dom';
 import styles from './Nav.module.css';
 
 const links = [
-  { to: '/', label: 'Home' },
   { to: '/about', label: 'About' },
   { to: '/work', label: 'Work' },
   { to: '/goods', label: 'Goods' },
@@ -15,7 +14,8 @@ export default function Nav() {
     <header className={styles.header}>
       <div className={styles.inner}>
         <NavLink to="/" className={styles.brand}>
-          MJ
+          <span className={styles.brandTop}>MJ</span>
+          <span className={styles.brandSub}>secret archive / art & tattoo</span>
         </NavLink>
 
         <nav className={styles.nav}>
@@ -26,7 +26,6 @@ export default function Nav() {
               className={({ isActive }) =>
                 isActive ? `${styles.link} ${styles.active}` : styles.link
               }
-              end={l.to === '/'}
             >
               {l.label}
             </NavLink>

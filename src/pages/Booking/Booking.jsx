@@ -33,16 +33,13 @@ export default function Booking() {
   return (
     <section className={styles.wrap}>
       <h2 className={styles.h2}>Booking</h2>
-      <p className={styles.p}>
-        예약은 이메일로만 받습니다. 아래 폼을 채우고 버튼을 누르면 메일 앱이
-        열려요.
-      </p>
+      <p className={styles.p}>Only Email</p>
 
       <div className={styles.grid}>
         <div className={styles.card}>
           <div className={styles.label}>Email</div>
           <div className={styles.email}>{artistEmail}</div>
-          <div className={styles.small}>* DM 대신 이메일로 부탁해요.</div>
+          <div className={styles.small}>Please email me instead of DM.</div>
         </div>
 
         <form className={styles.form} onSubmit={(e) => e.preventDefault()}>
@@ -103,7 +100,7 @@ export default function Booking() {
           </a>
 
           <div className={styles.tiny}>
-            버튼이 안 열리면: 메일 앱 기본 설정이 필요할 수 있어요.
+            If the button doesn't open: you may need your mail app preferences.{' '}
           </div>
         </form>
       </div>

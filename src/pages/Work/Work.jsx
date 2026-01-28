@@ -7,22 +7,22 @@ export default function Work() {
 
   const artItems = useMemo(
     () => [
-      { id: 'a1', title: 'Art 01', note: 'Graphite / paper' },
-      { id: 'a2', title: 'Art 02', note: 'Digital' },
-      { id: 'a3', title: 'Art 03', note: 'Mixed media' },
-      { id: 'a4', title: 'Art 04' },
-      { id: 'a5', title: 'Art 05' },
-      { id: 'a6', title: 'Art 06' },
+      { id: 'a1', title: 'Archive 01', note: 'graphite / paper' },
+      { id: 'a2', title: 'Archive 02', note: 'charcoal / texture' },
+      { id: 'a3', title: 'Archive 03', note: 'ink / distortion' },
+      { id: 'a4', title: 'Archive 04', note: 'study' },
+      { id: 'a5', title: 'Archive 05', note: 'draft' },
+      { id: 'a6', title: 'Archive 06', note: 'unfinished' },
     ],
     []
   );
 
   const tattooItems = useMemo(
     () => [
-      { id: 't1', title: 'Tattoo 01', note: 'Fine line' },
-      { id: 't2', title: 'Tattoo 02', note: 'Flash' },
-      { id: 't3', title: 'Tattoo 03' },
-      { id: 't4', title: 'Tattoo 04' },
+      { id: 't1', title: 'Tattoo Example 01', note: 'fine line' },
+      { id: 't2', title: 'Tattoo Example 02', note: 'flash' },
+      { id: 't3', title: 'Tattoo Example 03', note: 'small piece' },
+      { id: 't4', title: 'Tattoo Example 04', note: 'reference' },
     ],
     []
   );
@@ -31,37 +31,32 @@ export default function Work() {
     <section>
       <div className={styles.head}>
         <h2 className={styles.h2}>Work</h2>
-        <p className={styles.p}>
-          그림 작업이 메인. 타투는 예시/레퍼런스 중심으로.
-        </p>
+        <p className={styles.p}>ART</p>
 
         <div className={styles.tabs}>
           <button
+            type="button"
+            onClick={() => setTab('art')}
             className={
               tab === 'art' ? `${styles.tab} ${styles.active}` : styles.tab
             }
-            onClick={() => setTab('art')}
-            type="button"
           >
-            Art (Main)
+            ART (MAIN)
           </button>
+
           <button
+            type="button"
+            onClick={() => setTab('tattoo')}
             className={
               tab === 'tattoo' ? `${styles.tab} ${styles.active}` : styles.tab
             }
-            onClick={() => setTab('tattoo')}
-            type="button"
           >
-            Tattoo (Examples)
+            TATTOO (EXAMPLES)
           </button>
         </div>
       </div>
 
-      {tab === 'art' ? (
-        <Gallery items={artItems} />
-      ) : (
-        <Gallery items={tattooItems} />
-      )}
+      <Gallery items={tab === 'art' ? artItems : tattooItems} />
     </section>
   );
 }

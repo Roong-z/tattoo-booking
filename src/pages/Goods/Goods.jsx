@@ -17,9 +17,7 @@ export default function Goods() {
     <section>
       <div className={styles.head}>
         <h2 className={styles.h2}>Goods</h2>
-        <p className={styles.p}>
-          클레이/아트 작품 판매 공간(결제는 아직 연결 X). 문의로 진행.
-        </p>
+        <p className={styles.p}>Contact me</p>
         <a
           className={styles.cta}
           href="mailto:your.email@example.com?subject=Goods%20Inquiry"
